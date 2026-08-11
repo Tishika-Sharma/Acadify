@@ -20,8 +20,13 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "StudyCompanion",
-  description: "Your exam prep, mapped out.",
+  title: "Acadify - Study in Flow",
+  description: "Adaptive daily study planning, capacity-aware exam pacing, and burnout prevention.",
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({

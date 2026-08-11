@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#09090C" />
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#8B5CF6" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Rounded Tile Container -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" stroke="rgba(139, 92, 246, 0.3)" stroke-width="8" />
+
+  <!-- Inner Lucide GraduationCap + Sparkle Motif -->
+  <g transform="translate(64, 64) scale(16)" filter="url(#glow)">
+    <!-- Graduation Cap Roof & Tassel -->
+    <path
+      d="M22 10v6M2 10l10-5 10 5-10 5z"
+      fill="none"
+      stroke="url(#iconGrad)"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <!-- Graduation Cap Base -->
+    <path
+      d="M6 12v5c3 3 9 3 12 0v-5"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>
